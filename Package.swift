@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBFaceTracker",
@@ -36,8 +36,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBFaceTracker",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBFaceTracker.zip",
-            checksum: "553f8f5abbd83cb1d5eb1a445728396c299d52bc8ca739f5ce75fbd3c312aaee"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBFaceTracker.zip",
+            checksum: "4c107e2b81613417ab9ad08f29c3f5e99d3f9706e2bc67410b1d59d784a7fba2"
         ),
         .target(
             name: "BNBFaceTracker_BNBSdkCore",
